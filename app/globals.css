@@ -1,26 +1,32 @@
-@import "tailwindcss";
+@import url('https://fonts.cdnfonts.com/css/ivy-journal');
+/* Ya */
+@import url('https://fonts.googleapis.com/css2?family=Ivy+Journal&display=swap');
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter Tight', sans-serif; /* default font */
+
+  overflow-x: hidden;
+
+
+}
+/* Hide scrollbar but allow scroll */
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* IE / Edge legacy */
+body {
+  -ms-overflow-style: none;
 }
